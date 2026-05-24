@@ -24,6 +24,7 @@ header {
     display: flex;
     align-items: center;
     padding-top: 50px;
+    display: none;
 }
 
 .hedr__img{
@@ -155,6 +156,7 @@ header {
 }
 
 .cardd{
+    display: none;
     position: relative;
     width: 640px;
     border-radius: 10px;
